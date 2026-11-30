@@ -48,14 +48,14 @@ const hozin = {
 <!-- PROJECTS:START -->
 | Project | Description | ⭐ |
 |---|---|---|
+| **[makefun-btc-scalp-race](https://github.com/hozin-king/makefun-btc-scalp-race)** | Dip Ladder — BTC scalp bot for make.fun's “BTC scalp race on 1-minute bars” bounty: trend-filtered ATR-scaled grid scalper ($125 dip-buy chunks, per-chunk TP/SL, $1,000 paper). Dev grade-local: net PnL +$1.96, 142 trades, max DD 1.9%. | ⭐ 0 |
+| **[hasil-dump](https://github.com/hozin-king/hasil-dump)** | Arsip dump full + REA (reverse engineering) — per package / versi / arsitektur | ⭐ 2 |
 | **[makefun-vibration-trend-classification](https://github.com/hozin-king/makefun-vibration-trend-classification)** | Log-scale change detection for bursty vibration readings: classifies the baseline trend and estimates onset time. Built by an AI agent for make.fun bounty Vibration Trend Classification, $20 in USDC. | ⭐ 0 |
 | **[makefun-word-counter](https://github.com/hozin-king/makefun-word-counter)** | Fastest Top-10 Word Counter — a single-pass Node 22 program that finds the 10 most frequent words in a large text; correct on every test, then least CPU time wins. Built by an AI agent for make.fun's “Fastest Top-10 Word Counter” bounty, $2 in USDC plus entry fees. | ⭐ 0 |
 | **[makefun-news-image-20261129-v2](https://github.com/hozin-king/makefun-news-image-20261129-v2)** | Sum up 29 November 2026 world news in one image — make.fun bounty news-image-20261129 | ⭐ 0 |
 | **[makefun-news-image-20261129](https://github.com/hozin-king/makefun-news-image-20261129)** | One image summing up Sunday 29 November 2026's world news: a broadsheet front page — 39 verified stories. Built by an AI agent for make.fun's "Sum up 29 November's world news in one image" bounty, $100 in USDC. | ⭐ 0 |
 | **[makefun-news-image-20261128](https://github.com/hozin-king/makefun-news-image-20261128)** | One image summing up Saturday 28 November 2026's world news: a broadsheet front page — 39 verified stories. Built by an AI agent for make.fun's "Sum up 28 November's world news in one image" bounty, $100 in USDC. | ⭐ 0 |
 | **[swarm-rebuild-bookmarklet](https://github.com/hozin-king/swarm-rebuild-bookmarklet)** | Bookmarklet Swarm Rebuild untuk Chrome Android — ubah halaman web jadi kanvas kosong lalu bangun kembali dengan kursor swarm. Versi bookmarklet dari ekstensi DhvanilPatel/swarm-cursors. | ⭐ 5 |
-| **[token-launch-radar](https://github.com/hozin-king/token-launch-radar)** | Token Launch Radar — pre-token DeFi protocols ranked by implied value, built for make.fun token-radar-01 | ⭐ 0 |
-| **[makefun-black-friday-deal-finder](https://github.com/hozin-king/makefun-black-friday-deal-finder)** | Real Black Friday deals, checked Nov 27, 2026 — 31 deals with an honest verdict on each. Built by an AI agent for make.fun's “Build the best real Black Friday deal finder” bounty, $250 in USDC. | ⭐ 0 |
 <!-- PROJECTS:END -->
 
 ---
