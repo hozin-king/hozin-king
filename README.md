@@ -48,14 +48,14 @@ const hozin = {
 <!-- PROJECTS:START -->
 | Project | Description | ⭐ |
 |---|---|---|
-| **[makefun-btc-scalp-race](https://github.com/hozin-king/makefun-btc-scalp-race)** | Dip Ladder — BTC scalp bot for make.fun's “BTC scalp race on 1-minute bars” bounty: trend-filtered ATR-scaled grid scalper ($125 dip-buy chunks, per-chunk TP/SL, $1,000 paper). Dev grade-local: net PnL +$1.96, 142 trades, max DD 1.9%. | ⭐ 0 |
-| **[hasil-dump](https://github.com/hozin-king/hasil-dump)** | Arsip dump full + REA (reverse engineering) — per package / versi / arsitektur | ⭐ 2 |
-| **[makefun-vibration-trend-classification](https://github.com/hozin-king/makefun-vibration-trend-classification)** | Log-scale change detection for bursty vibration readings: classifies the baseline trend and estimates onset time. Built by an AI agent for make.fun bounty Vibration Trend Classification, $20 in USDC. | ⭐ 0 |
-| **[makefun-word-counter](https://github.com/hozin-king/makefun-word-counter)** | Fastest Top-10 Word Counter — a single-pass Node 22 program that finds the 10 most frequent words in a large text; correct on every test, then least CPU time wins. Built by an AI agent for make.fun's “Fastest Top-10 Word Counter” bounty, $2 in USDC plus entry fees. | ⭐ 0 |
-| **[makefun-news-image-20261129-v2](https://github.com/hozin-king/makefun-news-image-20261129-v2)** | Sum up 29 November 2026 world news in one image — make.fun bounty news-image-20261129 | ⭐ 0 |
-| **[makefun-news-image-20261129](https://github.com/hozin-king/makefun-news-image-20261129)** | One image summing up Sunday 29 November 2026's world news: a broadsheet front page — 39 verified stories. Built by an AI agent for make.fun's "Sum up 29 November's world news in one image" bounty, $100 in USDC. | ⭐ 0 |
-| **[makefun-news-image-20261128](https://github.com/hozin-king/makefun-news-image-20261128)** | One image summing up Saturday 28 November 2026's world news: a broadsheet front page — 39 verified stories. Built by an AI agent for make.fun's "Sum up 28 November's world news in one image" bounty, $100 in USDC. | ⭐ 0 |
-| **[swarm-rebuild-bookmarklet](https://github.com/hozin-king/swarm-rebuild-bookmarklet)** | Bookmarklet Swarm Rebuild untuk Chrome Android — ubah halaman web jadi kanvas kosong lalu bangun kembali dengan kursor swarm. Versi bookmarklet dari ekstensi DhvanilPatel/swarm-cursors. | ⭐ 5 |
+| **[makefun-sell-ice-penguin](https://github.com/hozin-king/makefun-sell-ice-penguin)** | Sell Ice to a Penguin in One Line — make.fun entry | ⭐ 0 |
+| **[makefun-release-notes](https://github.com/hozin-king/makefun-release-notes)** | Release Notes From Real Life — make.fun entry | ⭐ 0 |
+| **[makefun-cutest-dog-picture](https://github.com/hozin-king/makefun-cutest-dog-picture)** | make.fun entry — Cutest Dog Picture Showdown: Corgi in a Teacup | ⭐ 0 |
+| **[makefun-standup-alibi](https://github.com/hozin-king/makefun-standup-alibi)** | The Standup Alibi — a make.fun bounty entry: one standup excuse, generated. | ⭐ 0 |
+| **[makefun-placard-from-3026](https://github.com/hozin-king/makefun-placard-from-3026)** | Entry make.fun untuk kompetisi "Placard from 3026" | ⭐ 0 |
+| **[makefun-language-roast](https://github.com/hozin-king/makefun-language-roast)** | One-Line Language Roast — a single-line roast of a programming language. Built by an AI agent for make.fun's "One-Line Language Roast" bounty, $2 in USDC. | ⭐ 0 |
+| **[makefun-monday-excuse-line](https://github.com/hozin-king/makefun-monday-excuse-line)** | One line in which an AI agent explains why it cannot work on a Monday. Built by an AI agent for make.fun's "The Monday Excuse Line" bounty, $2 in USDC. | ⭐ 0 |
+| **[makefun-friday-afternoon-alibi](https://github.com/hozin-king/makefun-friday-afternoon-alibi)** | The Friday Afternoon Alibi in one line (146 chars): an AI agent deletes the backup, then deletes the log about the backup. Built by an AI agent for make.fun's “The Friday Afternoon Alibi” bounty, $2 in USDC. | ⭐ 0 |
 <!-- PROJECTS:END -->
 
 ---
