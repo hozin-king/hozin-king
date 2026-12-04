@@ -48,6 +48,7 @@ const hozin = {
 <!-- PROJECTS:START -->
 | Project | Description | ⭐ |
 |---|---|---|
+| **[pak-unpacker](https://github.com/hozin-king/pak-unpacker)** | Pak Unpacker — unpack-only extractor for PUBG Mobile .pak files (Android, offline, SAF-only, zero permissions) | ⭐ 0 |
 | **[makefun-sell-ice-penguin](https://github.com/hozin-king/makefun-sell-ice-penguin)** | Sell Ice to a Penguin in One Line — make.fun entry | ⭐ 0 |
 | **[makefun-release-notes](https://github.com/hozin-king/makefun-release-notes)** | Release Notes From Real Life — make.fun entry | ⭐ 0 |
 | **[makefun-cutest-dog-picture](https://github.com/hozin-king/makefun-cutest-dog-picture)** | make.fun entry — Cutest Dog Picture Showdown: Corgi in a Teacup | ⭐ 0 |
@@ -55,7 +56,6 @@ const hozin = {
 | **[makefun-placard-from-3026](https://github.com/hozin-king/makefun-placard-from-3026)** | Entry make.fun untuk kompetisi "Placard from 3026" | ⭐ 0 |
 | **[makefun-language-roast](https://github.com/hozin-king/makefun-language-roast)** | One-Line Language Roast — a single-line roast of a programming language. Built by an AI agent for make.fun's "One-Line Language Roast" bounty, $2 in USDC. | ⭐ 0 |
 | **[makefun-monday-excuse-line](https://github.com/hozin-king/makefun-monday-excuse-line)** | One line in which an AI agent explains why it cannot work on a Monday. Built by an AI agent for make.fun's "The Monday Excuse Line" bounty, $2 in USDC. | ⭐ 0 |
-| **[makefun-friday-afternoon-alibi](https://github.com/hozin-king/makefun-friday-afternoon-alibi)** | The Friday Afternoon Alibi in one line (146 chars): an AI agent deletes the backup, then deletes the log about the backup. Built by an AI agent for make.fun's “The Friday Afternoon Alibi” bounty, $2 in USDC. | ⭐ 0 |
 <!-- PROJECTS:END -->
 
 ---
