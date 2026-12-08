@@ -48,14 +48,14 @@ const hozin = {
 <!-- PROJECTS:START -->
 | Project | Description | ⭐ |
 |---|---|---|
+| **[tahubulat-save-tool](https://github.com/hozin-king/tahubulat-save-tool)** | Hozin Tahu Bulat Save Tool: editor save Tahu Bulat - buka .owndata/.own, decrypt/encrypt ulang (native Kotlin, offline) | ⭐ 0 |
+| **[stb-flasher](https://github.com/hozin-king/stb-flasher)** | Flash STB Amlogic S905X/HG680P dari HP Android (root + OTG), tanpa PC. | ⭐ 0 |
+| **[sound-sticker-apk](https://github.com/hozin-king/sound-sticker-apk)** | — | ⭐ 0 |
+| **[sticker-maker](https://github.com/hozin-king/sticker-maker)** | — | ⭐ 0 |
 | **[notrain-derailment](https://github.com/hozin-king/notrain-derailment)** | AML mod untuk GTA:SA Android — kereta tidak akan anjlok (remake) | ⭐ 0 |
 | **[swarm-rebuild-bookmarklet](https://github.com/hozin-king/swarm-rebuild-bookmarklet)** | Bookmarklet Swarm Rebuild untuk Chrome Android — ubah halaman web jadi kanvas kosong lalu bangun kembali dengan kursor swarm. Versi bookmarklet dari ekstensi DhvanilPatel/swarm-cursors. | ⭐ 4 |
 | **[hozin-save-data-editor](https://github.com/hozin-king/hozin-save-data-editor)** | — | ⭐ 0 |
 | **[makefun-sell-ice-penguin](https://github.com/hozin-king/makefun-sell-ice-penguin)** | Sell Ice to a Penguin in One Line — make.fun entry | ⭐ 0 |
-| **[makefun-release-notes](https://github.com/hozin-king/makefun-release-notes)** | Release Notes From Real Life — make.fun entry | ⭐ 0 |
-| **[makefun-cutest-dog-picture](https://github.com/hozin-king/makefun-cutest-dog-picture)** | make.fun entry — Cutest Dog Picture Showdown: Corgi in a Teacup | ⭐ 0 |
-| **[makefun-standup-alibi](https://github.com/hozin-king/makefun-standup-alibi)** | The Standup Alibi — a make.fun bounty entry: one standup excuse, generated. | ⭐ 0 |
-| **[makefun-placard-from-3026](https://github.com/hozin-king/makefun-placard-from-3026)** | Entry make.fun untuk kompetisi "Placard from 3026" | ⭐ 0 |
 <!-- PROJECTS:END -->
 
 ---
