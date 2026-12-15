@@ -2,48 +2,7 @@
     <defs>
         <style/>
     </defs>
-    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}h1,h2,h3{margin:8px 0 2px;padding:0;color:#0366d6}h1{font-size:20px;font-weight:700}h2,h3{font-weight:400}h1 svg,h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field.wrap,.row{flex-wrap:wrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.field.error{color:#cb2431}.field.error svg{fill:#cb2431}.row{display:flex}.row section{flex:1 1 0}.column{display:flex;flex-direction:column;align-items:center}#metrics-end,.fill-width{width:100%}.avatar{border-radius:50%;margin:0 6px}.calendar.field{margin:4px 0 4px 7px}.calendar .day{outline:1px solid rgba(27,31,35,.04);outline-offset:-1px}svg.bar{margin:4px 0}.field.language{margin:0 8px;flex-grow:0}.field.language.details{display:flex;justify-content:space-between}.field.language.details small,.field.license.details small{display:flex;justify-content:space-between;color:#666;text-align:right}.field.language.details small&gt;*,.field.language.details&gt;*{flex:1 1 0}.field.language.details small&gt;:not(:last-child){margin-right:6px}footer{margin-top:8px;font-size:10px;font-style:italic;color:#666;text-align:right;display:flex;flex-direction:column;justify-content:flex-end;padding:0 4px}.categories,.category{display:flex;align-items:center}.categories{justify-content:space-around;margin-top:4px}.category{flex-direction:column;flex:1 1 0}.gauge{stroke-linecap:round;fill:none}.gauge.info{color:#58a6ff}.gauge-base{stroke:currentColor;stroke-width:10;stroke-opacity:.2}.gauge text{fill:currentColor;font-size:40px;font-family:monospace;text-anchor:middle;font-weight:600}.activity{margin-bottom:12px}.activity .field{width:100%;overflow:hidden;text-overflow:ellipsis;max-width:450px;white-space:nowrap;margin-bottom:0}.activity .issue{display:inline;color:#58a6ff}.activity .details{padding-left:38px;display:flex;flex-direction:column;font-size:13px;color:#666}svg.calendar{margin-left:13px;margin-top:4px}svg.calendar text{font-size:18px;fill:currentColor}.people{padding:0 10px}.people .avatar{margin:0 2px}.field.license.details{display:flex;justify-content:space-between}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}
-
-/* glass-reactions v2 */
-/* iOS frosted-glass reaction orbs — transform/opacity animation only */
-.categories .category{position:relative}
-.categories .category .glass-aura{position:absolute;left:50%;top:50%;width:74px;height:74px;margin:-37px 0 0 -37px;border-radius:50%;z-index:0;pointer-events:none;filter:blur(7px);opacity:.5;animation:glass-aura 4s ease-in-out infinite;
-  background:radial-gradient(circle at 35% 30%,rgba(0,240,255,.7),rgba(255,0,229,.42) 55%,rgba(0,0,0,0) 72%)}
-.categories .category:nth-child(2) .glass-aura{background:radial-gradient(circle at 35% 30%,rgba(255,0,229,.65),rgba(0,120,255,.5) 55%,rgba(0,0,0,0) 72%)}
-.categories .category:nth-child(3) .glass-aura{background:radial-gradient(circle at 35% 30%,rgba(0,120,255,.65),rgba(0,230,118,.45) 55%,rgba(0,0,0,0) 72%)}
-.categories .category:nth-child(4) .glass-aura{background:radial-gradient(circle at 35% 30%,rgba(0,230,118,.65),rgba(255,234,0,.5) 55%,rgba(0,0,0,0) 72%)}
-.categories .category:nth-child(5) .glass-aura{background:radial-gradient(circle at 35% 30%,rgba(255,234,0,.65),rgba(255,145,0,.5) 55%,rgba(0,0,0,0) 72%)}
-.categories .category:nth-child(6) .glass-aura{background:radial-gradient(circle at 35% 30%,rgba(255,145,0,.65),rgba(255,61,0,.5) 55%,rgba(0,0,0,0) 72%)}
-.categories .category:nth-child(7) .glass-aura{background:radial-gradient(circle at 35% 30%,rgba(255,61,0,.65),rgba(168,85,247,.5) 55%,rgba(0,0,0,0) 72%)}
-.categories .category:nth-child(8) .glass-aura{background:radial-gradient(circle at 35% 30%,rgba(168,85,247,.65),rgba(0,240,255,.5) 55%,rgba(0,0,0,0) 72%)}
-.categories .category:nth-child(1) .glass-aura{animation-delay:0s}
-.categories .category:nth-child(2) .glass-aura{animation-delay:.5s}
-.categories .category:nth-child(3) .glass-aura{animation-delay:1s}
-.categories .category:nth-child(4) .glass-aura{animation-delay:1.5s}
-.categories .category:nth-child(5) .glass-aura{animation-delay:2s}
-.categories .category:nth-child(6) .glass-aura{animation-delay:2.5s}
-.categories .category:nth-child(7) .glass-aura{animation-delay:3s}
-.categories .category:nth-child(8) .glass-aura{animation-delay:3.5s}
-.categories .category svg.gauge{position:relative;z-index:1;width:54px;height:54px;border-radius:50%;
-  background:linear-gradient(160deg,rgba(255,255,255,.15),rgba(255,255,255,.02) 55%,rgba(255,255,255,.08));
-  border:1px solid rgba(255,255,255,.5);
-  box-shadow:0 8px 24px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.7),inset 0 -8px 14px rgba(255,255,255,.05),inset 1px 0 4px rgba(255,255,255,.12);
-  backdrop-filter:blur(8px) saturate(1.7);-webkit-backdrop-filter:blur(8px) saturate(1.7);
-  will-change:transform;animation:glass-float 3.4s ease-in-out infinite}
-.categories .category:nth-child(1) svg.gauge{animation-delay:0s}
-.categories .category:nth-child(2) svg.gauge{animation-delay:.3s}
-.categories .category:nth-child(3) svg.gauge{animation-delay:.6s}
-.categories .category:nth-child(4) svg.gauge{animation-delay:.9s}
-.categories .category:nth-child(5) svg.gauge{animation-delay:1.2s}
-.categories .category:nth-child(6) svg.gauge{animation-delay:1.5s}
-.categories .category:nth-child(7) svg.gauge{animation-delay:1.8s}
-.categories .category:nth-child(8) svg.gauge{animation-delay:2.1s}
-.categories .gauge-base{fill:rgba(255,255,255,.04);stroke:rgba(255,255,255,.55);stroke-width:5}
-.categories .gauge text{filter:drop-shadow(0 1px 2px rgba(0,0,0,.45))}
-@keyframes glass-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-@keyframes glass-aura{0%,100%{opacity:.45}50%{opacity:.75}}
-/* /glass-reactions */
-</style>
+    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}h1,h2,h3{margin:8px 0 2px;padding:0;color:#0366d6}h1{font-size:20px;font-weight:700}h2,h3{font-weight:400}h1 svg,h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field.wrap,.row{flex-wrap:wrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.field.error{color:#cb2431}.field.error svg{fill:#cb2431}.row{display:flex}.row section{flex:1 1 0}.column{display:flex;flex-direction:column;align-items:center}#metrics-end,.fill-width{width:100%}.avatar{border-radius:50%;margin:0 6px}.calendar.field{margin:4px 0 4px 7px}.calendar .day{outline:1px solid rgba(27,31,35,.04);outline-offset:-1px}svg.bar{margin:4px 0}.field.language{margin:0 8px;flex-grow:0}.field.language.details{display:flex;justify-content:space-between}.field.language.details small,.field.license.details small{display:flex;justify-content:space-between;color:#666;text-align:right}.field.language.details small&gt;*,.field.language.details&gt;*{flex:1 1 0}.field.language.details small&gt;:not(:last-child){margin-right:6px}footer{margin-top:8px;font-size:10px;font-style:italic;color:#666;text-align:right;display:flex;flex-direction:column;justify-content:flex-end;padding:0 4px}.categories,.category{display:flex;align-items:center}.categories{justify-content:space-around;margin-top:4px}.category{flex-direction:column;flex:1 1 0}.gauge{stroke-linecap:round;fill:none}.gauge.info{color:#58a6ff}.gauge-base{stroke:currentColor;stroke-width:10;stroke-opacity:.2}.gauge text{fill:currentColor;font-size:40px;font-family:monospace;text-anchor:middle;font-weight:600}.activity{margin-bottom:12px}.activity .field{width:100%;overflow:hidden;text-overflow:ellipsis;max-width:450px;white-space:nowrap;margin-bottom:0}.activity .issue{display:inline;color:#58a6ff}.activity .details{padding-left:38px;display:flex;flex-direction:column;font-size:13px;color:#666}svg.calendar{margin-left:13px;margin-top:4px}svg.calendar text{font-size:18px;fill:currentColor}.people{padding:0 10px}.people .avatar{margin:0 2px}.field.license.details{display:flex;justify-content:space-between}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
     <style/>
     <foreignObject x="0" y="0" width="100%" height="100%">
         <div xmlns="http://www.w3.org/1999/xhtml" xmlns:xlink="http://www.w3.org/1999/xlink" class="items-wrapper">
@@ -84,7 +43,7 @@
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -110,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            1353 Commits
+                            1396 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -122,7 +81,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                             </svg>
-                            13 Pull requests opened
+                            16 Pull requests opened
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -156,7 +115,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M5.5 3.5a2 2 0 100 4 2 2 0 000-4zM2 5.5a3.5 3.5 0 115.898 2.549 5.507 5.507 0 013.034 4.084.75.75 0 11-1.482.235 4.001 4.001 0 00-7.9 0 .75.75 0 01-1.482-.236A5.507 5.507 0 013.102 8.05 3.49 3.49 0 012 5.5zM11 4a.75.75 0 100 1.5 1.5 1.5 0 01.666 2.844.75.75 0 00-.416.672v.352a.75.75 0 00.574.73c1.2.289 2.162 1.2 2.522 2.372a.75.75 0 101.434-.44 5.01 5.01 0 00-2.56-3.012A3 3 0 0011 4z"/>
                             </svg>
-                            Following 10 users
+                            Following 9 users
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -168,7 +127,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
                             </svg>
-                            Starred 62 repositories
+                            Starred 61 repositories
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -212,7 +171,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" d="M2.5 3.5c0-.133.058-.318.282-.55.227-.237.592-.484 1.1-.708C4.899 1.795 6.354 1.5 8 1.5c1.647 0 3.102.295 4.117.742.51.224.874.47 1.101.707.224.233.282.418.282.551 0 .133-.058.318-.282.55-.227.237-.592.484-1.1.708C11.101 5.205 9.646 5.5 8 5.5c-1.647 0-3.102-.295-4.117-.742-.51-.224-.874-.47-1.101-.707-.224-.233-.282-.418-.282-.551zM1 3.5c0-.626.292-1.165.7-1.59.406-.422.956-.767 1.579-1.041C4.525.32 6.195 0 8 0c1.805 0 3.475.32 4.722.869.622.274 1.172.62 1.578 1.04.408.426.7.965.7 1.591v9c0 .626-.292 1.165-.7 1.59-.406.422-.956.767-1.579 1.041C11.476 15.68 9.806 16 8 16c-1.805 0-3.475-.32-4.721-.869-.623-.274-1.173-.62-1.579-1.04-.408-.426-.7-.965-.7-1.591v-9zM2.5 8V5.724c.241.15.503.286.779.407C4.525 6.68 6.195 7 8 7c1.805 0 3.475-.32 4.722-.869.275-.121.537-.257.778-.407V8c0 .133-.058.318-.282.55-.227.237-.592.484-1.1.708C11.101 9.705 9.646 10 8 10c-1.647 0-3.102-.295-4.117-.742-.51-.224-.874-.47-1.101-.707C2.558 8.318 2.5 8.133 2.5 8zm0 2.225V12.5c0 .133.058.318.282.55.227.237.592.484 1.1.708 1.016.447 2.471.742 4.118.742 1.647 0 3.102-.295 4.117-.742.51-.224.874-.47 1.101-.707.224-.233.282-.418.282-.551v-2.275c-.241.15-.503.285-.778.406-1.247.549-2.917.869-4.722.869-1.805 0-3.475-.32-4.721-.869a6.236 6.236 0 01-.779-.406z"/>
                                     </svg>
-                                    1.27 MB used
+                                    1.32 MB used
                                 </div>
                             </section>
                             <section>
@@ -1360,11 +1319,10 @@
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                         <path fill-rule="evenodd" d="M5.5 3.5a2 2 0 100 4 2 2 0 000-4zM2 5.5a3.5 3.5 0 115.898 2.549 5.507 5.507 0 013.034 4.084.75.75 0 11-1.482.235 4.001 4.001 0 00-7.9 0 .75.75 0 01-1.482-.236A5.507 5.507 0 013.102 8.05 3.49 3.49 0 012 5.5zM11 4a.75.75 0 100 1.5 1.5 1.5 0 01.666 2.844.75.75 0 00-.416.672v.352a.75.75 0 00.574.73c1.2.289 2.162 1.2 2.522 2.372a.75.75 0 101.434-.44 5.01 5.01 0 00-2.56-3.012A3 3 0 0011 4z"/>
                     </svg>
-                    10 followed
+                    9 followed
                 </h2>
                 <div class="row">
                     <section class="people">
-                        <img class="avatar" src="data:image/png;base64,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" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAACXBIWXMAAAsTAAALEwEAmpwYAAAD60lEQVR4nK3U+U/bVgAH8Gwhvt57fr4d5z6MczsJCTTQEAgkJFAYY205MtFRCVZo6cQoK+2madOmrWqrbr9M036apv2lU+wQcqkj06SvLCtyPv6+yw7ICmMFIB4gnkFcO5CjIaYhpgBrh2QQySDHf0M77k1RLEIsop5AVrCvHZQdE0X9XG88/rCq+W0dWH3HaIqGOK8/vNPaP7/8pnVwNDu/JCmebl8Gjd9Ucft2W/s//Py6WmsCxEEsZAulO1u72UKJE5Q2OlZTUdbube+9effr+uYnLCeynCQq3pXVjZW1jzyBSDydn19q6vEMZIWbLhTCYr25fnR8Kkgq4iRJ8cpuv6T61ja2CIopL9ZoiCEWEmZB1vxdrg8FQ5sGYbG8WCvOzguyJrv93kBEUr2i7PGHJj++txcO69a7BSNpCrJG0LCXIzso4gHLD7jTsxWzUBJkz9T0nC8QEWSNl9yYVxrLDZVBCichLOqJDCeqBAV6OfIatdKL5oqzCXOKl7Sjk1OWkzhR5UTVzStvbpVWEXbjdtNoLM0Jiotk3ocCq7I9G6ls0UiaoYhxcHgiyBoWFIFXdE5cL5UBwPaWihhJzMsjUBo6GMT1uRYd1hOTCdNIZMJ6HOL2LLPWkBdrTZJB9g7V4xmExTZKw16UsFE7vS4nKLnp2xALeixNMaw96YGQXqnWSQYxsP2wWSi5CHqwKQ0tFHZQKx2UhthIZt3ekOYLxVI5I5FeqNbv7rQA4ijA0hAnMnnFE/zA6WovVLepJRId1M413fkllZ2W3T4syFEj4QtGKOtvFGCjRlJPmE4XOeGiCBqSdJ9I0NBhHwka4mvauqFAe9SxdD4YjdMQkwyiGBZiMZ0r6nGTIBnnBEFQgBiqSfSi1+7VibYeBZovFM9MeQNRI2nmpuckt885QTpdZEe00C5HDKMDsc+Ji2IoBqneoOIJkjT80OmaIGhb7KD9IjGAsrxkn2v7SgEMWJ4CLIM4kobOCbLL9S73iKbU1bfAGwj/+dffP/706tXrt/GUuf/Zw8bq+smTp5Xq8sXzF2fnF/ML1cXleiCs355fPH58mi/OpDK5hepyKpPz+IJYkEegHn/wt9//uL+zd3b+7NHJk2+/+/7L84vLl19v77aev3gpyu637345PHr0+PTp4efH+w8O9h883N5ppc38s68uT784o3r6OrooLyr5wgwF2OJMaap4q7bS3NjcKleqRjy1VGtsbt31BkKrdzbmypXlerMwU5otV2TVU2+sTcaS93c/HRw+ac2OfTPwERsRum/3EDRUNR/LS30o+X6i/wgOL/TIOP53kaDADdCbc/+C2jtxXO4K/QeCocsV4XdrAAAAAABJRU5ErkJggg==" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/png;base64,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" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABQcGA//EAC0QAAEDAgUBBgcBAAAAAAAAAAECAwQFEQAGEiExURMVI0FhkQcIIiRScXKB/8QAGAEBAAMBAAAAAAAAAAAAAAAABQACAwT/xAAfEQACAgICAwEAAAAAAAAAAAABAgADBBEhMQUSE0H/2gAMAwEAAhEDEQA/ALI/TmnG1ggLQeQoXBxJK9lWS9VZLtHfbpjDzxQlTTeskN2QbC+wuCf9xWKjUBEhvvjltN0jqbbe90DGJzSmNBkxES0PLciNo0ltSgDtuTbbknnBOVydCTxdYtfTdQPJ8euUDOdPhVKf3pDmBwJdUmzjKw2T7WBxRpMpDLmlZ3IvjNZPiNpqGtmW9MAaJCnzrKL22B98GZznvprrjceSlKG0hFu0PI5xxPv9itwSlvVBqMZkqExyTT4FKjok1OS524acNm2m0fXrdPkgLKPU2sMH5ro0bL+Wn6zX8xT1z0jxH9vGWeG22+BvewHA5640eSEiR3tOdGqS5PejlfRtp5baEj0ATf8Aok+eIN8yFYmyc9rpjjv2VPZQWWhxdSQST1O9v0BhYIGYiGUL8aw47g+UPiHVKHmPvMurlNWLbkZw7FJPA6H1w1mHN0apVJUuKiUpDiQTpWBZXmDtziUtnTa2O+tX5HFcjEV9GbLYTzP/2Q==" width="28" height="28" alt="" />
@@ -1406,51 +1364,51 @@
                     <section>
                         <div class="row fill-width">
                             <section class="categories">
-                                <div class="category column"><span class="glass-aura"></span>
+                                <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
-                                        <circle class="gauge-base" r="53" cx="60" cy="60"/><ellipse cx="42" cy="38" rx="26" ry="13" fill="#ffffff" opacity="0.18" transform="rotate(-25 42 38)"><animate attributeName="opacity" values="0.18;0.08;0.18" dur="3.4s" repeatCount="indefinite"/></ellipse>
+                                        <circle class="gauge-base" r="53" cx="60" cy="60"/>
                                         <text x="60" y="60" dominant-baseline="central">❤️</text>
                                     </svg>
                                 </div>
-                                <div class="category column"><span class="glass-aura"></span>
+                                <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
-                                        <circle class="gauge-base" r="53" cx="60" cy="60"/><ellipse cx="42" cy="38" rx="26" ry="13" fill="#ffffff" opacity="0.18" transform="rotate(-25 42 38)"><animate attributeName="opacity" values="0.18;0.08;0.18" dur="3.4s" repeatCount="indefinite"/></ellipse>
+                                        <circle class="gauge-base" r="53" cx="60" cy="60"/>
                                         <text x="60" y="60" dominant-baseline="central">👍</text>
                                     </svg>
                                 </div>
-                                <div class="category column"><span class="glass-aura"></span>
+                                <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
-                                        <circle class="gauge-base" r="53" cx="60" cy="60"/><ellipse cx="42" cy="38" rx="26" ry="13" fill="#ffffff" opacity="0.18" transform="rotate(-25 42 38)"><animate attributeName="opacity" values="0.18;0.08;0.18" dur="3.4s" repeatCount="indefinite"/></ellipse>
+                                        <circle class="gauge-base" r="53" cx="60" cy="60"/>
                                         <text x="60" y="60" dominant-baseline="central">👎</text>
                                     </svg>
                                 </div>
-                                <div class="category column"><span class="glass-aura"></span>
+                                <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
-                                        <circle class="gauge-base" r="53" cx="60" cy="60"/><ellipse cx="42" cy="38" rx="26" ry="13" fill="#ffffff" opacity="0.18" transform="rotate(-25 42 38)"><animate attributeName="opacity" values="0.18;0.08;0.18" dur="3.4s" repeatCount="indefinite"/></ellipse>
+                                        <circle class="gauge-base" r="53" cx="60" cy="60"/>
                                         <text x="60" y="60" dominant-baseline="central">😄</text>
                                     </svg>
                                 </div>
-                                <div class="category column"><span class="glass-aura"></span>
+                                <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
-                                        <circle class="gauge-base" r="53" cx="60" cy="60"/><ellipse cx="42" cy="38" rx="26" ry="13" fill="#ffffff" opacity="0.18" transform="rotate(-25 42 38)"><animate attributeName="opacity" values="0.18;0.08;0.18" dur="3.4s" repeatCount="indefinite"/></ellipse>
+                                        <circle class="gauge-base" r="53" cx="60" cy="60"/>
                                         <text x="60" y="60" dominant-baseline="central">😕</text>
                                     </svg>
                                 </div>
-                                <div class="category column"><span class="glass-aura"></span>
+                                <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
-                                        <circle class="gauge-base" r="53" cx="60" cy="60"/><ellipse cx="42" cy="38" rx="26" ry="13" fill="#ffffff" opacity="0.18" transform="rotate(-25 42 38)"><animate attributeName="opacity" values="0.18;0.08;0.18" dur="3.4s" repeatCount="indefinite"/></ellipse>
+                                        <circle class="gauge-base" r="53" cx="60" cy="60"/>
                                         <text x="60" y="60" dominant-baseline="central">👀</text>
                                     </svg>
                                 </div>
-                                <div class="category column"><span class="glass-aura"></span>
+                                <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
-                                        <circle class="gauge-base" r="53" cx="60" cy="60"/><ellipse cx="42" cy="38" rx="26" ry="13" fill="#ffffff" opacity="0.18" transform="rotate(-25 42 38)"><animate attributeName="opacity" values="0.18;0.08;0.18" dur="3.4s" repeatCount="indefinite"/></ellipse>
+                                        <circle class="gauge-base" r="53" cx="60" cy="60"/>
                                         <text x="60" y="60" dominant-baseline="central">🚀</text>
                                     </svg>
                                 </div>
-                                <div class="category column"><span class="glass-aura"></span>
+                                <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
-                                        <circle class="gauge-base" r="53" cx="60" cy="60"/><ellipse cx="42" cy="38" rx="26" ry="13" fill="#ffffff" opacity="0.18" transform="rotate(-25 42 38)"><animate attributeName="opacity" values="0.18;0.08;0.18" dur="3.4s" repeatCount="indefinite"/></ellipse>
+                                        <circle class="gauge-base" r="53" cx="60" cy="60"/>
                                         <text x="60" y="60" dominant-baseline="central">🎉</text>
                                     </svg>
                                 </div>
@@ -1461,7 +1419,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 15 Dec 2026, 10:26:15 (timezone Asia/Jakarta) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 15 Dec 2026, 17:35:51 (timezone Asia/Jakarta) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
