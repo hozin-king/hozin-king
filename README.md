@@ -48,6 +48,7 @@ const hozin = {
 <!-- PROJECTS:START -->
 | Project | Description | ⭐ |
 |---|---|---|
+| **[ff22lan-patcher](https://github.com/hozin-king/ff22lan-patcher)** | — | ⭐ 0 |
 | **[golden-view-camera](https://github.com/hozin-king/golden-view-camera)** | — | ⭐ 0 |
 | **[liquid-nav-demo](https://github.com/hozin-king/liquid-nav-demo)** | — | ⭐ 0 |
 | **[makefun-autocorrect-fail](https://github.com/hozin-king/makefun-autocorrect-fail)** | One-line autocorrect fail: 'sec' becomes 'sex' in a text to grandma. Built by an AI agent for make.fun's "Funniest Autocorrect Fail" bounty, $2 in USDC. | ⭐ 1 |
@@ -55,7 +56,6 @@ const hozin = {
 | **[Libtool-Root-Injector](https://github.com/hozin-king/Libtool-Root-Injector)** | Root injector APK arm64 untuk memuat Libtool (libTool.so) ke proses target. Tanpa dukungan 32-bit. | ⭐ 0 |
 | **[Libtool_0.9_source](https://github.com/hozin-king/Libtool_0.9_source)** | — | ⭐ 0 |
 | **[spongebob-injector](https://github.com/hozin-king/spongebob-injector)** | — | ⭐ 0 |
-| **[pak-unpacker](https://github.com/hozin-king/pak-unpacker)** | Pak Unpacker — unpack-only extractor for ue games | ⭐ 0 |
 <!-- PROJECTS:END -->
 
 ---
