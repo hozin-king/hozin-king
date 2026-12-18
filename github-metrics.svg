@@ -2,48 +2,7 @@
     <defs>
         <style/>
     </defs>
-    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}h1,h2,h3{margin:8px 0 2px;padding:0;color:#0366d6}h1{font-size:20px;font-weight:700}h2,h3{font-weight:400}h1 svg,h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field.wrap,.row{flex-wrap:wrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.field.error{color:#cb2431}.field.error svg{fill:#cb2431}.row{display:flex}.row section{flex:1 1 0}.column{display:flex;flex-direction:column;align-items:center}#metrics-end,.fill-width{width:100%}.avatar{border-radius:50%;margin:0 6px}.calendar.field{margin:4px 0 4px 7px}.calendar .day{outline:1px solid rgba(27,31,35,.04);outline-offset:-1px}svg.bar{margin:4px 0}.field.language{margin:0 8px;flex-grow:0}.field.language.details{display:flex;justify-content:space-between}.field.language.details small,.field.license.details small{display:flex;justify-content:space-between;color:#666;text-align:right}.field.language.details small&gt;*,.field.language.details&gt;*{flex:1 1 0}.field.language.details small&gt;:not(:last-child){margin-right:6px}footer{margin-top:8px;font-size:10px;font-style:italic;color:#666;text-align:right;display:flex;flex-direction:column;justify-content:flex-end;padding:0 4px}.categories,.category{display:flex;align-items:center}.categories{justify-content:space-around;margin-top:4px}.category{flex-direction:column;flex:1 1 0}.gauge{stroke-linecap:round;fill:none}.gauge.info{color:#58a6ff}.gauge-base{stroke:currentColor;stroke-width:10;stroke-opacity:.2}.gauge text{fill:currentColor;font-size:40px;font-family:monospace;text-anchor:middle;font-weight:600}.activity{margin-bottom:12px}.activity .field{width:100%;overflow:hidden;text-overflow:ellipsis;max-width:450px;white-space:nowrap;margin-bottom:0}.activity .issue{display:inline;color:#58a6ff}.activity .details{padding-left:38px;display:flex;flex-direction:column;font-size:13px;color:#666}svg.calendar{margin-left:13px;margin-top:4px}svg.calendar text{font-size:18px;fill:currentColor}.people{padding:0 10px}.people .avatar{margin:0 2px}.field.license.details{display:flex;justify-content:space-between}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}
-
-/* glass-reactions v2 */
-/* iOS frosted-glass reaction orbs — transform/opacity animation only */
-.categories .category{position:relative}
-.categories .category .glass-aura{position:absolute;left:50%;top:50%;width:74px;height:74px;margin:-37px 0 0 -37px;border-radius:50%;z-index:0;pointer-events:none;filter:blur(7px);opacity:.5;animation:glass-aura 4s ease-in-out infinite;
-  background:radial-gradient(circle at 35% 30%,rgba(0,240,255,.7),rgba(255,0,229,.42) 55%,rgba(0,0,0,0) 72%)}
-.categories .category:nth-child(2) .glass-aura{background:radial-gradient(circle at 35% 30%,rgba(255,0,229,.65),rgba(0,120,255,.5) 55%,rgba(0,0,0,0) 72%)}
-.categories .category:nth-child(3) .glass-aura{background:radial-gradient(circle at 35% 30%,rgba(0,120,255,.65),rgba(0,230,118,.45) 55%,rgba(0,0,0,0) 72%)}
-.categories .category:nth-child(4) .glass-aura{background:radial-gradient(circle at 35% 30%,rgba(0,230,118,.65),rgba(255,234,0,.5) 55%,rgba(0,0,0,0) 72%)}
-.categories .category:nth-child(5) .glass-aura{background:radial-gradient(circle at 35% 30%,rgba(255,234,0,.65),rgba(255,145,0,.5) 55%,rgba(0,0,0,0) 72%)}
-.categories .category:nth-child(6) .glass-aura{background:radial-gradient(circle at 35% 30%,rgba(255,145,0,.65),rgba(255,61,0,.5) 55%,rgba(0,0,0,0) 72%)}
-.categories .category:nth-child(7) .glass-aura{background:radial-gradient(circle at 35% 30%,rgba(255,61,0,.65),rgba(168,85,247,.5) 55%,rgba(0,0,0,0) 72%)}
-.categories .category:nth-child(8) .glass-aura{background:radial-gradient(circle at 35% 30%,rgba(168,85,247,.65),rgba(0,240,255,.5) 55%,rgba(0,0,0,0) 72%)}
-.categories .category:nth-child(1) .glass-aura{animation-delay:0s}
-.categories .category:nth-child(2) .glass-aura{animation-delay:.5s}
-.categories .category:nth-child(3) .glass-aura{animation-delay:1s}
-.categories .category:nth-child(4) .glass-aura{animation-delay:1.5s}
-.categories .category:nth-child(5) .glass-aura{animation-delay:2s}
-.categories .category:nth-child(6) .glass-aura{animation-delay:2.5s}
-.categories .category:nth-child(7) .glass-aura{animation-delay:3s}
-.categories .category:nth-child(8) .glass-aura{animation-delay:3.5s}
-.categories .category svg.gauge{position:relative;z-index:1;width:54px;height:54px;border-radius:50%;
-  background:linear-gradient(160deg,rgba(255,255,255,.15),rgba(255,255,255,.02) 55%,rgba(255,255,255,.08));
-  border:1px solid rgba(255,255,255,.5);
-  box-shadow:0 8px 24px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.7),inset 0 -8px 14px rgba(255,255,255,.05),inset 1px 0 4px rgba(255,255,255,.12);
-  backdrop-filter:blur(8px) saturate(1.7);-webkit-backdrop-filter:blur(8px) saturate(1.7);
-  will-change:transform;animation:glass-float 3.4s ease-in-out infinite}
-.categories .category:nth-child(1) svg.gauge{animation-delay:0s}
-.categories .category:nth-child(2) svg.gauge{animation-delay:.3s}
-.categories .category:nth-child(3) svg.gauge{animation-delay:.6s}
-.categories .category:nth-child(4) svg.gauge{animation-delay:.9s}
-.categories .category:nth-child(5) svg.gauge{animation-delay:1.2s}
-.categories .category:nth-child(6) svg.gauge{animation-delay:1.5s}
-.categories .category:nth-child(7) svg.gauge{animation-delay:1.8s}
-.categories .category:nth-child(8) svg.gauge{animation-delay:2.1s}
-.categories .gauge-base{fill:rgba(255,255,255,.04);stroke:rgba(255,255,255,.55);stroke-width:5}
-.categories .gauge text{filter:drop-shadow(0 1px 2px rgba(0,0,0,.45))}
-@keyframes glass-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-@keyframes glass-aura{0%,100%{opacity:.45}50%{opacity:.75}}
-/* /glass-reactions */
-</style>
+    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}h1,h2,h3{margin:8px 0 2px;padding:0;color:#0366d6}h1{font-size:20px;font-weight:700}h2,h3{font-weight:400}h1 svg,h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field.wrap,.row{flex-wrap:wrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.field.error{color:#cb2431}.field.error svg{fill:#cb2431}.row{display:flex}.row section{flex:1 1 0}.column{display:flex;flex-direction:column;align-items:center}#metrics-end,.fill-width{width:100%}.avatar{border-radius:50%;margin:0 6px}.calendar.field{margin:4px 0 4px 7px}.calendar .day{outline:1px solid rgba(27,31,35,.04);outline-offset:-1px}svg.bar{margin:4px 0}.field.language{margin:0 8px;flex-grow:0}.field.language.details{display:flex;justify-content:space-between}.field.language.details small,.field.license.details small{display:flex;justify-content:space-between;color:#666;text-align:right}.field.language.details small&gt;*,.field.language.details&gt;*{flex:1 1 0}.field.language.details small&gt;:not(:last-child){margin-right:6px}footer{margin-top:8px;font-size:10px;font-style:italic;color:#666;text-align:right;display:flex;flex-direction:column;justify-content:flex-end;padding:0 4px}.categories,.category{display:flex;align-items:center}.categories{justify-content:space-around;margin-top:4px}.category{flex-direction:column;flex:1 1 0}.gauge{stroke-linecap:round;fill:none}.gauge.info{color:#58a6ff}.gauge-base{stroke:currentColor;stroke-width:10;stroke-opacity:.2}.gauge text{fill:currentColor;font-size:40px;font-family:monospace;text-anchor:middle;font-weight:600}.activity{margin-bottom:12px}.activity .field{width:100%;overflow:hidden;text-overflow:ellipsis;max-width:450px;white-space:nowrap;margin-bottom:0}.activity .issue{display:inline;color:#58a6ff}.activity .details{padding-left:38px;display:flex;flex-direction:column;font-size:13px;color:#666}svg.calendar{margin-left:13px;margin-top:4px}svg.calendar text{font-size:18px;fill:currentColor}.people{padding:0 10px}.people .avatar{margin:0 2px}.field.license.details{display:flex;justify-content:space-between}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
     <style/>
     <foreignObject x="0" y="0" width="100%" height="100%">
         <div xmlns="http://www.w3.org/1999/xhtml" xmlns:xlink="http://www.w3.org/1999/xlink" class="items-wrapper">
@@ -71,20 +30,20 @@
                         <div class="field calendar">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
                                 <g>
-                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="15" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="75" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
+                                    <rect class="day" x="90" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
+                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -110,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            1444 Commits
+                            1479 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -212,7 +171,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" d="M2.5 3.5c0-.133.058-.318.282-.55.227-.237.592-.484 1.1-.708C4.899 1.795 6.354 1.5 8 1.5c1.647 0 3.102.295 4.117.742.51.224.874.47 1.101.707.224.233.282.418.282.551 0 .133-.058.318-.282.55-.227.237-.592.484-1.1.708C11.101 5.205 9.646 5.5 8 5.5c-1.647 0-3.102-.295-4.117-.742-.51-.224-.874-.47-1.101-.707-.224-.233-.282-.418-.282-.551zM1 3.5c0-.626.292-1.165.7-1.59.406-.422.956-.767 1.579-1.041C4.525.32 6.195 0 8 0c1.805 0 3.475.32 4.722.869.622.274 1.172.62 1.578 1.04.408.426.7.965.7 1.591v9c0 .626-.292 1.165-.7 1.59-.406.422-.956.767-1.579 1.041C11.476 15.68 9.806 16 8 16c-1.805 0-3.475-.32-4.721-.869-.623-.274-1.173-.62-1.579-1.04-.408-.426-.7-.965-.7-1.591v-9zM2.5 8V5.724c.241.15.503.286.779.407C4.525 6.68 6.195 7 8 7c1.805 0 3.475-.32 4.722-.869.275-.121.537-.257.778-.407V8c0 .133-.058.318-.282.55-.227.237-.592.484-1.1.708C11.101 9.705 9.646 10 8 10c-1.647 0-3.102-.295-4.117-.742-.51-.224-.874-.47-1.101-.707C2.558 8.318 2.5 8.133 2.5 8zm0 2.225V12.5c0 .133.058.318.282.55.227.237.592.484 1.1.708 1.016.447 2.471.742 4.118.742 1.647 0 3.102-.295 4.117-.742.51-.224.874-.47 1.101-.707.224-.233.282-.418.282-.551v-2.275c-.241.15-.503.285-.778.406-1.247.549-2.917.869-4.722.869-1.805 0-3.475-.32-4.721-.869a6.236 6.236 0 01-.779-.406z"/>
                                     </svg>
-                                    1.80 MB used
+                                    911 kB used
                                 </div>
                             </section>
                             <section>
@@ -320,7 +279,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M7.998 14.5c2.832 0 5-1.98 5-4.5 0-1.463-.68-2.19-1.879-3.383l-.036-.037c-1.013-1.008-2.3-2.29-2.834-4.434-.322.256-.63.579-.864.953-.432.696-.621 1.58-.046 2.73.473.947.67 2.284-.278 3.232-.61.61-1.545.84-2.403.633a2.788 2.788 0 01-1.436-.874A3.21 3.21 0 003 10c0 2.53 2.164 4.5 4.998 4.5zM9.533.753C9.496.34 9.16.009 8.77.146 7.035.75 4.34 3.187 5.997 6.5c.344.689.285 1.218.003 1.5-.419.419-1.54.487-2.04-.832-.173-.454-.659-.762-1.035-.454C2.036 7.44 1.5 8.702 1.5 10c0 3.512 2.998 6 6.498 6s6.5-2.5 6.5-6c0-2.137-1.128-3.26-2.312-4.438-1.19-1.184-2.436-2.425-2.653-4.81z"/>
                             </svg>
-                            Current streak 3 days
+                            Current streak 4 days
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -344,7 +303,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="M10.896 2H8.75V.75a.75.75 0 00-1.5 0V2H5.104a.25.25 0 00-.177.427l2.896 2.896a.25.25 0 00.354 0l2.896-2.896A.25.25 0 0010.896 2zM8.75 15.25a.75.75 0 01-1.5 0V14H5.104a.25.25 0 01-.177-.427l2.896-2.896a.25.25 0 01.354 0l2.896 2.896a.25.25 0 01-.177.427H8.75v1.25zm-6.5-6.5a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM6 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 016 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5zM12 8a.75.75 0 01-.75.75h-.5a.75.75 0 010-1.5h.5A.75.75 0 0112 8zm2.25.75a.75.75 0 000-1.5h-.5a.75.75 0 000 1.5h.5z"/>
                             </svg>
-                            Average per day at ~8.69
+                            Average per day at ~8.96
                         </div>
                     </section>
                 </div>
@@ -908,55 +867,18 @@
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
-                            <g transform="translate(-8.5, 11)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            <g transform="translate(-8.5, 10.966480446927374)">
+                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.0335195530726256 0,1.0335195530726258 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.0335195530726258 1.7,2.0335195530726256 z"/>
                             </g>
-                            <g transform="translate(-10.2, 12)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            <g transform="translate(-10.2, 11.932960893854748)">
+                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.0670391061452515 0,1.0670391061452513 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.0670391061452513 1.7,2.0670391061452515 z"/>
                             </g>
                         </g>
                         <g transform="translate(25.5, 15)">
-                            <g transform="translate(0, 6)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-1.7, 7)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-3.4, 8)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-5.1, 9)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-6.8, 10)">
-                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
-                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
-                            </g>
-                            <g transform="translate(-8.5, 10.966480446927374)">
-                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.0335195530726256 0,1.0335195530726258 z"/>
-                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.0335195530726258 1.7,2.0335195530726256 z"/>
-                            </g>
-                            <g transform="translate(-10.2, 11.932960893854748)">
-                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.0670391061452515 0,1.0670391061452513 z"/>
-                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.0670391061452513 1.7,2.0670391061452515 z"/>
-                            </g>
-                        </g>
-                        <g transform="translate(27.2, 16)">
                             <g transform="translate(0, 5.564245810055866)">
                                 <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.435754189944134 0,1.4357541899441342 z"/>
@@ -993,7 +915,7 @@
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.100558659217877 1.7,2.100558659217877 z"/>
                             </g>
                         </g>
-                        <g transform="translate(28.9, 17)">
+                        <g transform="translate(27.2, 16)">
                             <g transform="translate(0, 5.329608938547486)">
                                 <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.6703910614525137 0,1.670391061452514 z"/>
@@ -1030,7 +952,7 @@
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.23463687150838 1.7,2.2346368715083798 z"/>
                             </g>
                         </g>
-                        <g transform="translate(30.599999999999998, 18)">
+                        <g transform="translate(28.9, 17)">
                             <g transform="translate(0, 5.430167597765363)">
                                 <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.5698324022346366 0,1.5698324022346368 z"/>
@@ -1067,7 +989,7 @@
                                 <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.9720670391061452 1.7,2.972067039106145 z"/>
                             </g>
                         </g>
-                        <g transform="translate(32.3, 19)">
+                        <g transform="translate(30.599999999999998, 18)">
                             <g transform="translate(0, 5.865921787709498)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.1340782122905027 0,1.1340782122905029 z"/>
@@ -1104,7 +1026,7 @@
                                 <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.2681564245810055 1.7,2.2681564245810057 z"/>
                             </g>
                         </g>
-                        <g transform="translate(34, 20)">
+                        <g transform="translate(32.3, 19)">
                             <g transform="translate(0, 5.899441340782123)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.100558659217877 0,1.100558659217877 z"/>
@@ -1116,9 +1038,9 @@
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.1340782122905029 1.7,2.1340782122905027 z"/>
                             </g>
                             <g transform="translate(-3.4, 7.698324022346369)">
-                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.3016759776536313 0,1.3016759776536313 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.3016759776536313 1.7,2.3016759776536313 z"/>
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.3016759776536313 0,1.3016759776536313 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.3016759776536313 1.7,2.3016759776536313 z"/>
                             </g>
                             <g transform="translate(-5.1, 8.966480446927374)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1136,16 +1058,16 @@
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.0670391061452513 1.7,2.0670391061452515 z"/>
                             </g>
                             <g transform="translate(-10.2, 11.396648044692737)">
-                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.6033519553072626 0,1.6033519553072626 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.6033519553072626 1.7,2.6033519553072626 z"/>
+                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.6033519553072626 0,1.6033519553072626 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.6033519553072626 1.7,2.6033519553072626 z"/>
                             </g>
                         </g>
-                        <g transform="translate(35.699999999999996, 21)">
-                            <g transform="translate(0, 4.558659217877095)">
+                        <g transform="translate(34, 20)">
+                            <g transform="translate(0, 4.625698324022347)">
                                 <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.441340782122905 0,2.441340782122905 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.441340782122905 1.7,3.441340782122905 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.3743016759776534 0,2.3743016759776534 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.3743016759776534 1.7,3.3743016759776534 z"/>
                             </g>
                             <g transform="translate(-1.7, 6.932960893854749)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1162,27 +1084,27 @@
                                 <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.039106145251397 0,2.039106145251397 z"/>
                                 <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.039106145251397 1.7,3.039106145251397 z"/>
                             </g>
-                            <g transform="translate(-6.8, 7.854748603351955)">
+                            <g transform="translate(-6.8, 7.888268156424581)">
                                 <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.145251396648044 0,3.1452513966480447 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.1452513966480447 1.7,4.145251396648044 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.111731843575419 0,3.111731843575419 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.111731843575419 1.7,4.111731843575419 z"/>
                             </g>
                             <g transform="translate(-8.5, 10.162011173184357)">
                                 <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.8379888268156424 0,1.8379888268156424 z"/>
                                 <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8379888268156424 1.7,2.8379888268156424 z"/>
                             </g>
-                            <g transform="translate(-10.2, 11.06145251396648)">
+                            <g transform="translate(-10.2, 11.128491620111731)">
                                 <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.9385474860335195 0,1.9385474860335195 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.9385474860335195 1.7,2.9385474860335195 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.8715083798882683 0,1.8715083798882683 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8715083798882683 1.7,2.8715083798882683 z"/>
                             </g>
                         </g>
-                        <g transform="translate(37.4, 22)">
-                            <g transform="translate(0, 4.5251396648044695)">
-                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.4748603351955305 0,2.4748603351955305 z"/>
-                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.4748603351955305 1.7,3.4748603351955305 z"/>
+                        <g transform="translate(35.699999999999996, 21)">
+                            <g transform="translate(0, 4.558659217877095)">
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.441340782122905 0,2.441340782122905 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.441340782122905 1.7,3.441340782122905 z"/>
                             </g>
                             <g transform="translate(-1.7, 5.793296089385475)">
                                 <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1215,7 +1137,7 @@
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.3687150837988826 1.7,2.368715083798883 z"/>
                             </g>
                         </g>
-                        <g transform="translate(39.1, 23)">
+                        <g transform="translate(37.4, 22)">
                             <g transform="translate(0, 5.698324022346369)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.3016759776536313 0,1.3016759776536313 z"/>
@@ -1252,21 +1174,21 @@
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.5698324022346368 1.7,2.5698324022346366 z"/>
                             </g>
                         </g>
-                        <g transform="translate(40.8, 24)">
+                        <g transform="translate(39.1, 23)">
                             <g transform="translate(0, 5.128491620111732)">
-                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.8715083798882683 0,1.8715083798882683 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8715083798882683 1.7,2.8715083798882683 z"/>
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.8715083798882683 0,1.8715083798882683 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.8715083798882683 1.7,2.8715083798882683 z"/>
                             </g>
                             <g transform="translate(-1.7, 5.960893854748603)">
-                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.039106145251397 0,2.039106145251397 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.039106145251397 1.7,3.039106145251397 z"/>
+                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.039106145251397 0,2.039106145251397 z"/>
+                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.039106145251397 1.7,3.039106145251397 z"/>
                             </g>
                             <g transform="translate(-3.4, 5.58659217877095)">
-                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.41340782122905 0,3.4134078212290504 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.4134078212290504 1.7,4.41340782122905 z"/>
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.41340782122905 0,3.4134078212290504 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.4134078212290504 1.7,4.41340782122905 z"/>
                             </g>
                             <g transform="translate(-5.1, 8.296089385474861)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1279,9 +1201,9 @@
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.1675977653631284 1.7,2.1675977653631286 z"/>
                             </g>
                             <g transform="translate(-8.5, 8.083798882681563)">
-                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.916201117318436 0,3.916201117318436 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.916201117318436 1.7,4.916201117318436 z"/>
+                                <path fill="#216e39" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,4.916201117318436 0,3.916201117318436 z"/>
+                                <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,3.916201117318436 1.7,4.916201117318436 z"/>
                             </g>
                             <g transform="translate(-10.2, 11.631284916201118)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
@@ -1289,7 +1211,7 @@
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.3687150837988826 1.7,2.368715083798883 z"/>
                             </g>
                         </g>
-                        <g transform="translate(42.5, 25)">
+                        <g transform="translate(40.8, 24)">
                             <g transform="translate(0, 5.865921787709498)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.1340782122905027 0,1.1340782122905029 z"/>
@@ -1326,7 +1248,7 @@
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.536312849162011 1.7,2.536312849162011 z"/>
                             </g>
                         </g>
-                        <g transform="translate(44.199999999999996, 26)">
+                        <g transform="translate(42.5, 25)">
                             <g transform="translate(0, 6)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
@@ -1346,6 +1268,11 @@
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.039106145251397 0,2.039106145251397 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.039106145251397 1.7,3.039106145251397 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 9.966480446927374)">
+                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.0335195530726256 0,1.0335195530726258 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.0335195530726258 1.7,2.0335195530726256 z"/>
                             </g>
                         </g>
                     </g>
@@ -1374,7 +1301,7 @@
                 </h2>
                 <div class="row">
                     <section class="people">
-                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAABgIFBwj/xAAoEAACAQMDBAIBBQAAAAAAAAABAwIEBREAEiEGEzFBFFFxByIjYYL/xAAWAQEBAQAAAAAAAAAAAAAAAAAEAwL/xAAcEQACAgMBAQAAAAAAAAAAAAAAAQIRAxIhBDH/2gAMAwEAAhEDEQA/AEt1uzm0ZQnMxME4HsY1F1vlVWqja7tmohETJAH1xwdVkXSbMyOV4WOPonSSoudAvtUU2z+QUTaP2nGIYzz4zzollkrDVrvFfYD8zuzbTGWWrZIE9vzgZ8ePr3prTfqD001e59fOjaDiSWLlmJ/zxoF1t3l2tFPQJm5tUQobRnyOB+c6LUnR9xFPH5Dmhh5MUx3Rj/WdKx+nVUw2Tz7OzVZGjrE5CF5IBGRg4PjWR33uVfV1WQ2qUhS57WRBAEBDwD9EjSahqXGD1iZjGI428ezo9cKlkp1jTt3sQIyOPIxozer4Kj1Wxbd7Nc20i6tCKyc1ETivawgn1gaB1t7uCKiaq+/soHR4FMz+ErHobff5966e6bYauy0rmRiJFY4iMDRO6Qgm41MIwjIBkjmQyeSTraxOHxk55FN9R//Z" width="28" height="28" alt="" />
+                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAABwgDBQYE/8QAKxAAAQMCBQIFBQEAAAAAAAAAAQIDBAURAAYHITESUQgTIkFhFTNxgZGy/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AD9qXm+JkfJs+vTEF0MAJaZBsXXSbJRf235PsAcJLmLXPUCtT3H/AK+/AbJuiPBAaQgdttz+ycMl4wafLn6Vx1Q21uJjVJp94JHCPLcTc/F1DAxytoM1Xssyqc2ptjMECpdMuU6XAjyiPtIFrEgb/lXO2At/DprbWKvmdnK+b5ZnJmpIhzFoCXEOAX6FEWuDY2PN7d9mqwkGV9MajlnVTIzrjq22HaiklTzSml9bDo6h0qsbK2sRfnth38ByVOE1UadJhyEhTT7ZbUCO4xRZNYrFMo0em1t9moy4iEtGbH9PnJAsC4k8L23sT32vbGhLaXCS4OoACyTx/MSpAT6UgAfGAEFbo1SrPiMy/JkS0Ip1Gpj0thlLdySuzR6jfklZ/TXzfBhxmZMNo6hwpIBDrtKfbUQbbJeaI/2r+40TF1sNqUdykYD/2Q==" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAACXBIWXMAAAsTAAALEwEAmpwYAAAD60lEQVR4nK3U+U/bVgAH8Gwhvt57fr4d5z6MczsJCTTQEAgkJFAYY205MtFRCVZo6cQoK+2madOmrWqrbr9M036apv2lU+wQcqkj06SvLCtyPv6+yw7ICmMFIB4gnkFcO5CjIaYhpgBrh2QQySDHf0M77k1RLEIsop5AVrCvHZQdE0X9XG88/rCq+W0dWH3HaIqGOK8/vNPaP7/8pnVwNDu/JCmebl8Gjd9Ucft2W/s//Py6WmsCxEEsZAulO1u72UKJE5Q2OlZTUdbube+9effr+uYnLCeynCQq3pXVjZW1jzyBSDydn19q6vEMZIWbLhTCYr25fnR8Kkgq4iRJ8cpuv6T61ja2CIopL9ZoiCEWEmZB1vxdrg8FQ5sGYbG8WCvOzguyJrv93kBEUr2i7PGHJj++txcO69a7BSNpCrJG0LCXIzso4gHLD7jTsxWzUBJkz9T0nC8QEWSNl9yYVxrLDZVBCichLOqJDCeqBAV6OfIatdKL5oqzCXOKl7Sjk1OWkzhR5UTVzStvbpVWEXbjdtNoLM0Jiotk3ocCq7I9G6ls0UiaoYhxcHgiyBoWFIFXdE5cL5UBwPaWihhJzMsjUBo6GMT1uRYd1hOTCdNIZMJ6HOL2LLPWkBdrTZJB9g7V4xmExTZKw16UsFE7vS4nKLnp2xALeixNMaw96YGQXqnWSQYxsP2wWSi5CHqwKQ0tFHZQKx2UhthIZt3ekOYLxVI5I5FeqNbv7rQA4ijA0hAnMnnFE/zA6WovVLepJRId1M413fkllZ2W3T4syFEj4QtGKOtvFGCjRlJPmE4XOeGiCBqSdJ9I0NBhHwka4mvauqFAe9SxdD4YjdMQkwyiGBZiMZ0r6nGTIBnnBEFQgBiqSfSi1+7VibYeBZovFM9MeQNRI2nmpuckt885QTpdZEe00C5HDKMDsc+Ji2IoBqneoOIJkjT80OmaIGhb7KD9IjGAsrxkn2v7SgEMWJ4CLIM4kobOCbLL9S73iKbU1bfAGwj/+dffP/706tXrt/GUuf/Zw8bq+smTp5Xq8sXzF2fnF/ML1cXleiCs355fPH58mi/OpDK5hepyKpPz+IJYkEegHn/wt9//uL+zd3b+7NHJk2+/+/7L84vLl19v77aev3gpyu637345PHr0+PTp4efH+w8O9h883N5ppc38s68uT784o3r6OrooLyr5wgwF2OJMaap4q7bS3NjcKleqRjy1VGtsbt31BkKrdzbmypXlerMwU5otV2TVU2+sTcaS93c/HRw+ac2OfTPwERsRum/3EDRUNR/LS30o+X6i/wgOL/TIOP53kaDADdCbc/+C2jtxXO4K/QeCocsV4XdrAAAAAABJRU5ErkJggg==" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAACXBIWXMAAAsTAAALEwEAmpwYAAAGMklEQVR4nJ3UaVDSeRgHcBLwAjUlZbTDPFLKLMtKtF1TM9TNDG3xQFFQDi9MLSUqa9uartlu28yy1PxjZmZG5VGhJIJAKWmSlXZYll1alkrwZ347O73YmZ3ajZ6332c+833zPAjB901FxZmTRYUQBH3PMuK/YwiqOLAjP43sR/Gx+8UTGxvoyU+jlRQX/SAKQdDOAh41gBDkZubrauFPsFo22zpoLiZiAY5MnH7qRJHBKARB65nRS52xBLypo62Jq70JwR7j7WLp72Gx3MM6bJ6Nvwf+6L6dhqEF67hER7PZeFP7yegpligHnPFMOxOim5WLranPLIyvO9bHBbMlnWIYGrDQ4++OOGMbLNLWEjnPAcnwQuUuNs72s2ERscEE04iFmC3ZdMNQ3zlOM21Mrc2NHKyQPlNRh8LQ8vSp/ZsWvt8bNPD74iOrHciemEPb8wxDk2OivKaah7pPEXE9u9a7q9e7jewJ1BVF6isZ+kuc18fCD8W7V5wpNww9uHdn3doFrw6TLnKcNwfbnIrG929aIkpzOUWxV+8lTQhTmv8I/ZYo+BZatb/gSobrzUynfSvxv863YCw0Vm/2OxrhmOyJEeX4DFdQZbuDLledMAy9nxswuMPrxS4vWeaM4ijnYrLdeBnt7havm6nur/cGa84nfTxH6yniGIoSH/AI2uKQRxvmCKOsevi++hLqaGWygu34dpevriF1aJt3b+VGw9BbRzL6eR4DvGlqDvZEqGmmN2Z3uNP+NW430txe7/EFQubLkqjLlUWGoecFpZdyll+mTlKwrZII5hBl3o0cf/nmVUzvaQMHlr8vWXXlaM6P3H5pSTE/wPh8DLqZjRclOjfFuQ3sDL+3zffprkWXMpxEhcHC2jKBADL4S+XTw/N9jEQsTEuqPf8nXO+2Ze8O/dyQ6QKxPNp3L+09F6+SHP+qi/iW2FRberEgKM3XjLUIvSsMszXYDGLM2L4Klx9o0bl1ydYAs8793uMd3OH729WKwupzZ/4fbao7/bSaWUCyrIwzziQifaYiFzigwgio7SFoea5TF8+xKtpKdpTSWJgA9/HBs01jfb+p2grrLpR/Kf519LWUPyggxSzC1yVaSNOxpasRp8iTzsYiJJmWXbzprWxzcdYMrTJ3NwM/osgFD/NAXz7oy4efFcjFJwUC6N/ohfNQd/MBnSrjrTCSQ5p1OsJIlGJ0PRlZF4e4EDepJmbSFRpyRzBGfoymk6S+qAvvb14L+vPAI55GzdWo2PCzjb3K/f+gtdVlHY0H30nzgTIFdHK6S1c3/pmUswhdvhpRG2t0bg2qJsa4jGJFcsWQlrjB8hydIvvpxZD2qgQwsEH/iDfStALu4sI9HPjJui8o1NG0TyNP07fGD9Uu03UxwR2m/hbneSNz+mQz8lwLth+OQ7QLJeDsrUwssaiWk4kacfzQpbAX1yI+PVgL9+dNSOm65hjtnQydIhE8yUVUCirUV/k6GVN3Mw4Wx3xoCB+7EQYU8UDFfCVipET6YU1Q1hZIa0skzhpta4MiLXXTtqd+bmd/FCe+VdL1z3ifFHFAlaOTMj61JcAdLP3jLMTDev74NcqnhgitmApLqJ/FUbCMPnrVWyeJuC9kqaBIZwebKdZoWxwab4ueaW+hrGKPiykjTeEvGgJ1A3xtVwboygbd60BH+lAjSXObo7+XjhgRRmhE1GHhCr2EAUuoQJYIlGxdC+VlzZI3TaFjKm5b9Xq8jbktDm03xfjsEeqoMknXnTUmZQ+1xmn7smE5AzzYAFRcuCtr8GrgWHvyaEsUog9y17UyBmuIWkmCXpoA2mlAyQLtSePN0cMNYepyx7Zjnoc3+OMmo8khHr31sbfLlz+vjxy5QX6npE9Io8GdDPCAB7q5H5TsN61rxpWcx1XzEepy14nmuLfCEK2MDrfFAiUNqNiggw1L6ZqW2Hf1Ia+u+D+q9tnGJN6upY+IqRPtifpbrFFZ/IfrK/WqVHB3LehdB1TcwdZEjTpjuDn2ac1iRE+ZS/9Zv/cNIRoZFShooIMJVBzQmQrkDLiN9vE6+U39UtnxFeLyFLh/I7jNAp1MbWfyqCRKL08GPTmgMx305unvZg1JqeP3swYuhr28vOIvSUQopW/4B4wAAAAASUVORK5CYII=" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABQcGA//EAC0QAAEDAgUBBgcBAAAAAAAAAAECAwQFEQAGEiExURMVI0FhkQcIIiRScXKB/8QAGAEBAAMBAAAAAAAAAAAAAAAABQACAwT/xAAfEQACAgICAwEAAAAAAAAAAAABAgADBBEhMQUSE0H/2gAMAwEAAhEDEQA/ALI/TmnG1ggLQeQoXBxJK9lWS9VZLtHfbpjDzxQlTTeskN2QbC+wuCf9xWKjUBEhvvjltN0jqbbe90DGJzSmNBkxES0PLciNo0ltSgDtuTbbknnBOVydCTxdYtfTdQPJ8euUDOdPhVKf3pDmBwJdUmzjKw2T7WBxRpMpDLmlZ3IvjNZPiNpqGtmW9MAaJCnzrKL22B98GZznvprrjceSlKG0hFu0PI5xxPv9itwSlvVBqMZkqExyTT4FKjok1OS524acNm2m0fXrdPkgLKPU2sMH5ro0bL+Wn6zX8xT1z0jxH9vGWeG22+BvewHA5640eSEiR3tOdGqS5PejlfRtp5baEj0ATf8Aok+eIN8yFYmyc9rpjjv2VPZQWWhxdSQST1O9v0BhYIGYiGUL8aw47g+UPiHVKHmPvMurlNWLbkZw7FJPA6H1w1mHN0apVJUuKiUpDiQTpWBZXmDtziUtnTa2O+tX5HFcjEV9GbLYTzP/2Q==" width="28" height="28" alt="" />
@@ -1416,51 +1343,51 @@
                     <section>
                         <div class="row fill-width">
                             <section class="categories">
-                                <div class="category column"><span class="glass-aura"></span>
+                                <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
-                                        <circle class="gauge-base" r="53" cx="60" cy="60"/><ellipse cx="42" cy="38" rx="26" ry="13" fill="#ffffff" opacity="0.18" transform="rotate(-25 42 38)"><animate attributeName="opacity" values="0.18;0.08;0.18" dur="3.4s" repeatCount="indefinite"/></ellipse>
+                                        <circle class="gauge-base" r="53" cx="60" cy="60"/>
                                         <text x="60" y="60" dominant-baseline="central">❤️</text>
                                     </svg>
                                 </div>
-                                <div class="category column"><span class="glass-aura"></span>
+                                <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
-                                        <circle class="gauge-base" r="53" cx="60" cy="60"/><ellipse cx="42" cy="38" rx="26" ry="13" fill="#ffffff" opacity="0.18" transform="rotate(-25 42 38)"><animate attributeName="opacity" values="0.18;0.08;0.18" dur="3.4s" repeatCount="indefinite"/></ellipse>
+                                        <circle class="gauge-base" r="53" cx="60" cy="60"/>
                                         <text x="60" y="60" dominant-baseline="central">👍</text>
                                     </svg>
                                 </div>
-                                <div class="category column"><span class="glass-aura"></span>
+                                <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
-                                        <circle class="gauge-base" r="53" cx="60" cy="60"/><ellipse cx="42" cy="38" rx="26" ry="13" fill="#ffffff" opacity="0.18" transform="rotate(-25 42 38)"><animate attributeName="opacity" values="0.18;0.08;0.18" dur="3.4s" repeatCount="indefinite"/></ellipse>
+                                        <circle class="gauge-base" r="53" cx="60" cy="60"/>
                                         <text x="60" y="60" dominant-baseline="central">👎</text>
                                     </svg>
                                 </div>
-                                <div class="category column"><span class="glass-aura"></span>
+                                <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
-                                        <circle class="gauge-base" r="53" cx="60" cy="60"/><ellipse cx="42" cy="38" rx="26" ry="13" fill="#ffffff" opacity="0.18" transform="rotate(-25 42 38)"><animate attributeName="opacity" values="0.18;0.08;0.18" dur="3.4s" repeatCount="indefinite"/></ellipse>
+                                        <circle class="gauge-base" r="53" cx="60" cy="60"/>
                                         <text x="60" y="60" dominant-baseline="central">😄</text>
                                     </svg>
                                 </div>
-                                <div class="category column"><span class="glass-aura"></span>
+                                <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
-                                        <circle class="gauge-base" r="53" cx="60" cy="60"/><ellipse cx="42" cy="38" rx="26" ry="13" fill="#ffffff" opacity="0.18" transform="rotate(-25 42 38)"><animate attributeName="opacity" values="0.18;0.08;0.18" dur="3.4s" repeatCount="indefinite"/></ellipse>
+                                        <circle class="gauge-base" r="53" cx="60" cy="60"/>
                                         <text x="60" y="60" dominant-baseline="central">😕</text>
                                     </svg>
                                 </div>
-                                <div class="category column"><span class="glass-aura"></span>
+                                <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
-                                        <circle class="gauge-base" r="53" cx="60" cy="60"/><ellipse cx="42" cy="38" rx="26" ry="13" fill="#ffffff" opacity="0.18" transform="rotate(-25 42 38)"><animate attributeName="opacity" values="0.18;0.08;0.18" dur="3.4s" repeatCount="indefinite"/></ellipse>
+                                        <circle class="gauge-base" r="53" cx="60" cy="60"/>
                                         <text x="60" y="60" dominant-baseline="central">👀</text>
                                     </svg>
                                 </div>
-                                <div class="category column"><span class="glass-aura"></span>
+                                <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
-                                        <circle class="gauge-base" r="53" cx="60" cy="60"/><ellipse cx="42" cy="38" rx="26" ry="13" fill="#ffffff" opacity="0.18" transform="rotate(-25 42 38)"><animate attributeName="opacity" values="0.18;0.08;0.18" dur="3.4s" repeatCount="indefinite"/></ellipse>
+                                        <circle class="gauge-base" r="53" cx="60" cy="60"/>
                                         <text x="60" y="60" dominant-baseline="central">🚀</text>
                                     </svg>
                                 </div>
-                                <div class="category column"><span class="glass-aura"></span>
+                                <div class="category column">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge info">
-                                        <circle class="gauge-base" r="53" cx="60" cy="60"/><ellipse cx="42" cy="38" rx="26" ry="13" fill="#ffffff" opacity="0.18" transform="rotate(-25 42 38)"><animate attributeName="opacity" values="0.18;0.08;0.18" dur="3.4s" repeatCount="indefinite"/></ellipse>
+                                        <circle class="gauge-base" r="53" cx="60" cy="60"/>
                                         <text x="60" y="60" dominant-baseline="central">🎉</text>
                                     </svg>
                                 </div>
@@ -1471,7 +1398,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 18 Dec 2026, 01:14:06 (timezone Asia/Jakarta) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 18 Dec 2026, 13:00:24 (timezone Asia/Jakarta) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
