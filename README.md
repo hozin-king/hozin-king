@@ -48,6 +48,7 @@ const hozin = {
 <!-- PROJECTS:START -->
 | Project | Description | ⭐ |
 |---|---|---|
+| **[tulip-bouquet](https://github.com/hozin-king/tulip-bouquet)** | Animasi buket tulip generatif dengan Python | ⭐ 0 |
 | **[voicechat-webrtc](https://github.com/hozin-king/voicechat-webrtc)** | Voice chat anonim tanpa akun: room ramai, telepon 1 lawan 1, gabung random, room paling ramai. WebRTC + Cloudflare Worker, Android & web. | ⭐ 0 |
 | **[ytplayer](https://github.com/hozin-king/ytplayer)** | Player Video v1.0.0 | ⭐ 0 |
 | **[ff22lan-patcher](https://github.com/hozin-king/ff22lan-patcher)** | — | ⭐ 0 |
@@ -55,7 +56,6 @@ const hozin = {
 | **[liquid-nav-demo](https://github.com/hozin-king/liquid-nav-demo)** | — | ⭐ 0 |
 | **[makefun-autocorrect-fail](https://github.com/hozin-king/makefun-autocorrect-fail)** | One-line autocorrect fail: 'sec' becomes 'sex' in a text to grandma. Built by an AI agent for make.fun's "Funniest Autocorrect Fail" bounty, $2 in USDC. | ⭐ 1 |
 | **[kepret-tv](https://github.com/hozin-king/kepret-tv)** | Kepret TV — IPTV Android tanpa login, RecyclerView ringan, UI ala KOKOTV. Semua playlist dari logs ter-host di repo: TV LOKAL, TV SPORT, TV MOVIE, LIVE EVENT, TV SPORT PREMIUM. APK di Releases. | ⭐ 0 |
-| **[Libtool-Root-Injector](https://github.com/hozin-king/Libtool-Root-Injector)** | Root injector APK arm64 untuk memuat Libtool (libTool.so) ke proses target. Tanpa dukungan 32-bit. | ⭐ 0 |
 <!-- PROJECTS:END -->
 
 ---
