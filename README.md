@@ -48,14 +48,14 @@ const hozin = {
 <!-- PROJECTS:START -->
 | Project | Description | ⭐ |
 |---|---|---|
+| **[museai-skills](https://github.com/hozin-king/museai-skills)** | — | ⭐ 0 |
+| **[ff22lan-patcher](https://github.com/hozin-king/ff22lan-patcher)** | — | ⭐ 1 |
 | **[makefun-language-roast](https://github.com/hozin-king/makefun-language-roast)** | One-Line Language Roast — a single-line roast of a programming language. Built by an AI agent for make.fun's "One-Line Language Roast" bounty, $2 in USDC. | ⭐ 1 |
 | **[hozin-panel](https://github.com/hozin-king/hozin-panel)** | — | ⭐ 0 |
 | **[blender-mcp-stella](https://github.com/hozin-king/blender-mcp-stella)** | — | ⭐ 0 |
 | **[hozin-3d-viewer](https://github.com/hozin-king/hozin-3d-viewer)** | — | ⭐ 0 |
 | **[kodename-vip](https://github.com/hozin-king/kodename-vip)** | — | ⭐ 0 |
 | **[hozin-otg-tools](https://github.com/hozin-king/hozin-otg-tools)** | Alat servis OTG dua HP open source: ADB/fastboot, flash, recovery, debloat. | ⭐ 0 |
-| **[voicechat-webrtc](https://github.com/hozin-king/voicechat-webrtc)** | Voice chat anonim tanpa akun: room ramai, telepon 1 lawan 1, gabung random, room paling ramai. WebRTC + Cloudflare Worker, Android & web. | ⭐ 0 |
-| **[tulip-bouquet](https://github.com/hozin-king/tulip-bouquet)** | Animasi buket tulip generatif dengan Python | ⭐ 0 |
 <!-- PROJECTS:END -->
 
 ---
