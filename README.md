@@ -48,6 +48,7 @@ const hozin = {
 <!-- PROJECTS:START -->
 | Project | Description | ⭐ |
 |---|---|---|
+| **[ytplayer](https://github.com/hozin-king/ytplayer)** | Player Video v1.0.0 | ⭐ 0 |
 | **[museai-skills](https://github.com/hozin-king/museai-skills)** | — | ⭐ 0 |
 | **[ff22lan-patcher](https://github.com/hozin-king/ff22lan-patcher)** | — | ⭐ 1 |
 | **[makefun-language-roast](https://github.com/hozin-king/makefun-language-roast)** | One-Line Language Roast — a single-line roast of a programming language. Built by an AI agent for make.fun's "One-Line Language Roast" bounty, $2 in USDC. | ⭐ 1 |
@@ -55,7 +56,6 @@ const hozin = {
 | **[blender-mcp-stella](https://github.com/hozin-king/blender-mcp-stella)** | — | ⭐ 0 |
 | **[hozin-3d-viewer](https://github.com/hozin-king/hozin-3d-viewer)** | — | ⭐ 0 |
 | **[kodename-vip](https://github.com/hozin-king/kodename-vip)** | — | ⭐ 0 |
-| **[hozin-otg-tools](https://github.com/hozin-king/hozin-otg-tools)** | Alat servis OTG dua HP open source: ADB/fastboot, flash, recovery, debloat. | ⭐ 0 |
 <!-- PROJECTS:END -->
 
 ---
