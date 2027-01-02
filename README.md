@@ -48,6 +48,7 @@ const hozin = {
 <!-- PROJECTS:START -->
 | Project | Description | ⭐ |
 |---|---|---|
+| **[touring-3d](https://github.com/hozin-king/touring-3d)** | Touring 3D — game touring motor keliling pulau Indonesia (libGDX, Android, full offline) | ⭐ 1 |
 | **[ytplayer](https://github.com/hozin-king/ytplayer)** | Player Video v1.0.0 | ⭐ 0 |
 | **[museai-skills](https://github.com/hozin-king/museai-skills)** | — | ⭐ 0 |
 | **[ff22lan-patcher](https://github.com/hozin-king/ff22lan-patcher)** | — | ⭐ 1 |
@@ -55,7 +56,6 @@ const hozin = {
 | **[hozin-panel](https://github.com/hozin-king/hozin-panel)** | — | ⭐ 0 |
 | **[blender-mcp-stella](https://github.com/hozin-king/blender-mcp-stella)** | — | ⭐ 0 |
 | **[hozin-3d-viewer](https://github.com/hozin-king/hozin-3d-viewer)** | — | ⭐ 0 |
-| **[kodename-vip](https://github.com/hozin-king/kodename-vip)** | — | ⭐ 0 |
 <!-- PROJECTS:END -->
 
 ---
